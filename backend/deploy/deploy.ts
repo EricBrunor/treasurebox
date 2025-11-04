@@ -10,7 +10,7 @@ const func: DeployFunction = async function (hre: HardhatRuntimeEnvironment) {
     log: true,
   });
 
-  console.log(`TreasureBox contract: `, deployedTreasureBox.address);
+  console.log(`TreasureBox contract deployed at: `, deployedTreasureBox.address);
 };
 export default func;
 func.id = "deploy_treasureBox"; // id required to prevent reexecution
