@@ -4,7 +4,7 @@ import { Providers } from "./providers";
 
 export const metadata: Metadata = {
   title: "Treasure Box - Encrypted Lottery System",
-  description: "Treasure Box DApp using Zama FHEVM",
+  description: "Treasure Box DApp using Zama FHEVM for encrypted lottery and reward distribution",
 };
 
 export default async function RootLayout({
