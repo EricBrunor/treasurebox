@@ -7,6 +7,7 @@ import {ZamaEthereumConfig} from "@fhevm/solidity/config/ZamaConfig.sol";
 /// @title TreasureBox - Encrypted Lottery and Reward Distribution System
 /// @author TreasureBox DApp
 /// @notice A DApp that performs probability-based lottery and reward distribution in encrypted state
+/// @dev Uses FHEVM for fully homomorphic encryption operations
 contract TreasureBox is ZamaEthereumConfig {
     // Reward types: 0 = None, 1 = Token, 2 = NFT, 3 = Points
     euint32 private _rewardType;
