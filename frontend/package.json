@@ -25,6 +25,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "@fhevm/mock-utils": "0.3.0-1",
+    "_comment": "FHEVM mock utils and relayer SDK updated",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
